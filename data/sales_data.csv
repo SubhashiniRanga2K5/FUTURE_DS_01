@@ -1,0 +1,1001 @@
+Year,Month,Region,Category,Product,Units_Sold,Unit_Price,Discount_Pct,Revenue
+2023,8,North,Food & Beverage,Water,21,24.74,0,519.63
+2024,4,West,Furniture,Sofa,24,610.36,0,14648.53
+2023,5,North,Food & Beverage,Tea,12,35.68,0,428.16
+2024,10,South,Electronics,Laptop,28,1183.2,0,33129.7
+2023,9,South,Furniture,Bookshelf,37,593.02,0,21941.66
+2024,2,West,Clothing,Dress,9,106.92,0,962.24
+2023,8,North,Food & Beverage,Snacks,35,42.82,0,1498.83
+2024,6,South,Food & Beverage,Tea,4,25.44,20,81.4
+2024,4,West,Clothing,Dress,31,215.62,0,6684.37
+2024,5,West,Food & Beverage,Coffee,45,27.51,15,1052.35
+2023,12,North,Clothing,T-Shirt,41,140.55,0,5762.67
+2024,12,East,Electronics,Laptop,24,569.01,0,13656.27
+2024,5,East,Furniture,Sofa,39,610.43,20,19045.44
+2023,7,South,Electronics,Headphones,24,986.19,5,22485.14
+2023,5,South,Furniture,Sofa,14,689.57,10,8688.53
+2024,10,East,Furniture,Chair,13,430.69,15,4759.1
+2024,4,East,Electronics,Headphones,37,719.55,5,25292.08
+2023,7,North,Furniture,Bed,22,702.19,10,13903.31
+2024,12,West,Electronics,Smart Watch,44,826.57,15,30913.58
+2023,1,South,Clothing,Dress,27,156.25,15,3586.0
+2023,8,North,Electronics,Tablet,9,870.29,10,7049.36
+2024,11,North,Clothing,Dress,32,167.25,10,4816.94
+2024,12,North,Electronics,Laptop,39,878.24,0,34251.32
+2024,2,North,Electronics,Laptop,28,592.95,0,16602.5
+2023,2,North,Electronics,Laptop,44,846.58,5,35387.1
+2023,1,South,Food & Beverage,Juice,38,29.83,10,1020.08
+2024,11,North,Furniture,Chair,16,366.31,5,5567.91
+2023,3,North,Furniture,Bookshelf,19,489.47,0,9299.86
+2024,7,South,Electronics,Laptop,40,648.01,0,25920.54
+2023,10,West,Electronics,Smartphone,7,982.39,15,5845.22
+2023,2,South,Electronics,Headphones,48,1177.87,5,53710.8
+2024,3,North,Furniture,Chair,16,708.84,15,9640.28
+2024,8,North,Electronics,Headphones,38,988.15,5,35672.3
+2024,2,West,Electronics,Tablet,46,911.19,10,37723.25
+2023,4,North,Sports,Cricket Bat,14,192.06,10,2420.01
+2023,12,South,Furniture,Chair,22,456.08,0,10033.78
+2023,11,West,Sports,Tennis Racket,34,196.01,10,5997.98
+2024,3,North,Electronics,Smart Watch,35,1051.87,0,36815.61
+2024,5,South,Food & Beverage,Snacks,35,38.95,20,1090.47
+2024,3,East,Sports,Cricket Bat,33,152.06,0,5017.83
+2024,9,North,Electronics,Tablet,31,1100.3,20,27287.35
+2024,10,North,Clothing,Jeans,26,193.89,10,4537.08
+2023,10,North,Furniture,Bed,25,594.61,0,14865.14
+2024,1,East,Electronics,Headphones,46,1069.31,15,41809.92
+2023,7,North,Food & Beverage,Tea,22,28.88,0,635.26
+2024,1,West,Sports,Football,42,271.62,0,11407.88
+2024,5,South,Food & Beverage,Water,44,44.17,5,1846.14
+2023,3,South,Sports,Yoga Mat,40,256.17,20,8197.59
+2024,1,South,Food & Beverage,Tea,19,31.54,0,599.17
+2023,7,West,Sports,Football,9,250.16,0,2251.44
+2024,6,South,Clothing,T-Shirt,25,184.22,0,4605.59
+2023,7,East,Sports,Dumbbells,12,230.57,0,2766.79
+2023,5,North,Electronics,Smart Watch,49,759.3,20,29764.74
+2024,10,North,Sports,Yoga Mat,21,215.76,0,4530.87
+2024,5,East,Sports,Football,34,181.74,0,6179.26
+2023,8,South,Furniture,Table,45,415.17,0,18682.82
+2024,11,West,Clothing,T-Shirt,24,186.26,5,4246.73
+2023,11,West,Electronics,Laptop,12,807.11,20,7748.21
+2023,12,North,Clothing,Jacket,46,107.19,0,4930.58
+2024,10,East,Furniture,Chair,26,486.25,0,12642.5
+2023,11,East,Food & Beverage,Tea,36,31.03,20,893.68
+2024,8,South,Food & Beverage,Tea,35,44.77,5,1488.67
+2023,8,East,Clothing,T-Shirt,32,208.01,5,6323.49
+2023,1,North,Sports,Cricket Bat,20,272.23,0,5444.66
+2023,12,South,Furniture,Sofa,41,688.86,0,28243.15
+2023,5,East,Food & Beverage,Snacks,35,35.46,5,1179.0
+2023,9,West,Sports,Yoga Mat,45,288.95,20,10402.15
+2023,11,East,Clothing,Shoes,18,221.24,10,3584.06
+2023,6,West,Clothing,Dress,46,189.12,0,8699.35
+2023,5,East,Clothing,Jacket,37,132.99,5,4674.51
+2023,1,West,Sports,Cricket Bat,7,297.76,10,1875.89
+2023,6,East,Food & Beverage,Juice,27,26.97,0,728.17
+2024,12,North,Furniture,Bed,20,397.53,0,7950.54
+2024,12,East,Electronics,Laptop,49,613.05,5,28537.5
+2024,5,North,Sports,Football,21,298.87,0,6276.36
+2023,2,West,Furniture,Sofa,41,436.72,0,17905.67
+2024,3,East,Electronics,Smart Watch,23,589.09,0,13548.97
+2024,10,South,Food & Beverage,Snacks,36,32.13,0,1156.64
+2024,9,North,Clothing,Dress,27,188.78,5,4842.19
+2024,12,West,Electronics,Smart Watch,29,645.24,0,18711.92
+2024,9,East,Clothing,Jacket,10,216.93,15,1843.88
+2024,1,North,Sports,Dumbbells,1,216.86,20,173.49
+2024,9,East,Furniture,Bed,27,577.63,0,15596.08
+2024,5,North,Electronics,Tablet,6,1002.7,5,5715.37
+2023,5,East,Sports,Tennis Racket,37,261.13,0,9661.92
+2023,3,North,Sports,Cricket Bat,13,173.16,15,1913.38
+2024,7,North,Clothing,Dress,34,162.15,15,4686.0
+2023,12,West,Clothing,Dress,30,210.2,5,5990.66
+2023,11,East,Sports,Dumbbells,39,161.82,0,6310.96
+2023,11,East,Clothing,Jeans,34,146.79,5,4741.34
+2023,5,West,Food & Beverage,Tea,4,32.02,15,108.88
+2024,5,North,Electronics,Headphones,6,875.28,0,5251.65
+2023,3,North,Furniture,Sofa,23,401.22,0,9228.02
+2024,3,South,Food & Beverage,Snacks,3,33.37,20,80.08
+2023,5,North,Sports,Football,18,184.57,0,3322.34
+2024,12,South,Sports,Cricket Bat,46,198.28,5,8664.97
+2023,9,North,Sports,Tennis Racket,22,153.08,15,2862.62
+2024,1,North,Sports,Cricket Bat,49,235.56,20,9234.13
+2024,8,South,Clothing,Dress,45,112.48,0,5061.64
+2023,11,West,Furniture,Sofa,45,696.89,0,31359.87
+2024,12,East,Furniture,Chair,39,478.83,0,18674.43
+2023,4,North,Clothing,Dress,4,147.61,10,531.41
+2023,2,South,Clothing,Dress,8,175.38,5,1332.92
+2024,4,South,Clothing,T-Shirt,34,134.32,5,4338.61
+2023,6,North,Sports,Cricket Bat,6,198.46,5,1131.21
+2023,3,North,Furniture,Chair,40,628.78,20,20121.11
+2023,4,West,Clothing,Dress,6,222.01,5,1265.45
+2024,11,East,Furniture,Chair,26,461.99,10,10810.6
+2024,1,South,Clothing,Dress,49,168.58,10,7434.41
+2023,11,West,Sports,Tennis Racket,33,199.08,5,6241.06
+2024,8,West,Sports,Football,20,180.74,10,3253.37
+2024,8,East,Electronics,Laptop,35,783.28,20,21931.72
+2024,5,South,Food & Beverage,Snacks,11,43.52,0,478.72
+2024,6,East,Furniture,Chair,29,405.91,10,10594.22
+2023,5,North,Food & Beverage,Juice,14,33.55,0,469.75
+2024,8,South,Sports,Football,39,254.21,15,8426.9
+2023,1,East,Sports,Cricket Bat,17,283.93,0,4826.84
+2024,6,South,Sports,Tennis Racket,3,240.43,0,721.3
+2023,7,South,Food & Beverage,Water,36,44.94,10,1456.21
+2024,1,East,Sports,Dumbbells,4,231.18,10,832.26
+2023,6,South,Furniture,Table,31,501.53,5,14770.02
+2024,4,South,Food & Beverage,Water,45,38.28,10,1550.38
+2023,11,South,Furniture,Bookshelf,5,680.72,20,2722.88
+2024,8,North,Clothing,Jacket,18,178.37,0,3210.74
+2024,4,West,Food & Beverage,Juice,4,39.96,0,159.85
+2023,10,East,Clothing,T-Shirt,29,117.51,15,2896.61
+2024,5,North,Furniture,Chair,46,424.53,15,16599.06
+2023,5,East,Electronics,Tablet,9,1036.32,0,9326.88
+2023,3,East,Electronics,Smart Watch,25,1112.65,20,22253.03
+2024,1,East,Clothing,Jacket,43,108.94,20,3747.59
+2023,8,South,Electronics,Headphones,49,1059.52,0,51916.35
+2023,1,North,Clothing,Dress,17,220.33,0,3745.58
+2023,7,North,Food & Beverage,Water,32,22.61,10,651.16
+2023,1,South,Furniture,Sofa,29,538.83,5,14844.68
+2024,2,East,Clothing,T-Shirt,28,162.73,5,4328.63
+2023,7,North,Furniture,Bookshelf,3,499.32,0,1497.97
+2024,7,West,Clothing,Dress,32,190.92,10,5498.4
+2023,8,North,Electronics,Laptop,8,626.63,10,4511.73
+2024,8,East,Furniture,Sofa,35,447.27,10,14088.97
+2023,6,West,Furniture,Bookshelf,14,467.26,15,5560.38
+2024,3,North,Clothing,T-Shirt,19,174.96,5,3158.12
+2023,4,West,Clothing,T-Shirt,42,204.01,0,8568.54
+2024,6,East,Food & Beverage,Snacks,30,29.71,15,757.51
+2024,12,West,Furniture,Bookshelf,17,697.39,5,11262.8
+2024,9,North,Electronics,Smartphone,2,965.43,0,1930.85
+2023,2,North,Furniture,Bookshelf,37,357.36,20,10577.75
+2024,6,East,Sports,Football,17,204.84,5,3308.16
+2023,5,North,Food & Beverage,Water,31,41.97,5,1236.12
+2024,7,East,Food & Beverage,Water,45,41.11,5,1757.65
+2023,11,North,Clothing,Jeans,36,197.52,0,7110.66
+2023,1,South,Furniture,Sofa,39,594.16,20,18537.85
+2023,4,North,Sports,Cricket Bat,35,274.64,15,8170.68
+2024,9,North,Furniture,Bed,2,392.64,0,785.28
+2024,11,South,Electronics,Laptop,42,854.2,0,35876.24
+2024,3,North,Clothing,Shoes,38,175.83,0,6681.45
+2024,1,West,Food & Beverage,Juice,49,25.44,5,1184.38
+2024,5,East,Furniture,Bed,16,689.68,0,11034.85
+2023,10,North,Electronics,Headphones,45,988.75,0,44493.62
+2023,10,East,Electronics,Smartphone,14,637.13,10,8027.89
+2023,2,South,Furniture,Table,30,371.95,5,10600.66
+2023,8,East,Furniture,Table,44,398.23,0,17521.98
+2023,7,South,Sports,Tennis Racket,44,231.59,15,8661.41
+2023,2,East,Food & Beverage,Water,16,31.24,15,424.91
+2023,11,West,Clothing,Jacket,13,168.47,20,1752.11
+2023,4,West,Furniture,Sofa,49,510.77,5,23776.45
+2024,10,West,Electronics,Headphones,25,775.28,5,18412.83
+2024,8,North,Electronics,Laptop,4,1017.95,5,3868.23
+2023,9,West,Electronics,Smart Watch,49,810.64,0,39721.52
+2023,5,East,Furniture,Table,6,742.93,15,3788.95
+2024,7,West,Furniture,Bed,4,442.67,20,1416.54
+2023,10,South,Sports,Tennis Racket,34,201.45,0,6849.45
+2023,5,West,Clothing,Jacket,47,130.96,5,5847.31
+2024,11,South,Food & Beverage,Tea,35,39.2,10,1234.73
+2023,8,North,Furniture,Sofa,47,363.95,15,14539.65
+2023,8,South,Sports,Football,28,216.27,0,6055.51
+2023,8,North,Clothing,Dress,5,193.23,0,966.13
+2024,10,East,Food & Beverage,Juice,6,44.09,0,264.55
+2024,2,West,Food & Beverage,Water,45,32.53,5,1390.83
+2024,2,South,Clothing,Jacket,27,208.74,10,5072.36
+2024,11,West,Furniture,Bookshelf,41,483.6,0,19827.75
+2024,11,North,Sports,Football,7,281.06,20,1573.95
+2024,10,West,Electronics,Tablet,32,774.48,10,22304.91
+2023,12,East,Clothing,Dress,2,139.44,10,251.0
+2024,2,East,Electronics,Laptop,24,1083.95,0,26014.92
+2023,2,South,Furniture,Table,28,603.05,20,13508.29
+2024,4,North,Sports,Yoga Mat,4,188.15,10,677.36
+2024,6,South,Electronics,Smartphone,18,1117.78,20,16096.08
+2024,3,East,Sports,Yoga Mat,12,143.93,0,1727.21
+2024,10,East,Furniture,Sofa,46,537.42,20,19776.9
+2023,7,West,Furniture,Bed,29,469.35,15,11569.47
+2024,1,North,Food & Beverage,Juice,44,21.75,10,861.35
+2023,3,West,Sports,Tennis Racket,5,297.44,5,1412.82
+2023,1,North,Food & Beverage,Tea,24,29.84,15,608.83
+2023,1,North,Furniture,Bookshelf,8,658.37,15,4476.91
+2023,12,East,Food & Beverage,Juice,24,43.1,10,930.97
+2024,4,East,Electronics,Laptop,9,688.34,5,5885.27
+2023,8,East,Sports,Dumbbells,13,163.93,5,2024.57
+2024,1,East,Clothing,Jacket,38,213.94,10,7316.69
+2024,9,North,Furniture,Chair,32,357.35,5,10863.35
+2024,8,South,Food & Beverage,Snacks,33,33.43,0,1103.03
+2024,10,West,Sports,Cricket Bat,39,161.23,5,5973.74
+2023,10,West,Clothing,Jeans,44,117.55,10,4654.91
+2023,6,North,Furniture,Sofa,39,595.18,0,23211.93
+2024,4,East,Food & Beverage,Tea,47,40.56,0,1906.12
+2024,6,East,Food & Beverage,Snacks,3,21.98,0,65.93
+2024,7,North,Furniture,Table,13,541.71,10,6338.03
+2023,7,East,Furniture,Bookshelf,32,549.28,5,16698.06
+2023,8,North,Clothing,Jacket,3,114.78,5,327.13
+2023,1,South,Sports,Dumbbells,12,167.87,20,1611.56
+2024,5,West,Clothing,Shoes,28,149.52,20,3349.35
+2024,9,South,Clothing,T-Shirt,34,163.4,15,4722.27
+2023,10,South,Clothing,Dress,12,151.06,5,1722.1
+2024,8,North,Sports,Cricket Bat,48,236.3,10,10208.02
+2024,9,West,Clothing,Shoes,47,176.15,5,7865.11
+2023,1,North,Food & Beverage,Tea,25,44.27,0,1106.65
+2024,8,South,Sports,Dumbbells,36,295.17,5,10094.86
+2023,10,North,Furniture,Table,10,617.76,0,6177.56
+2023,12,East,Sports,Yoga Mat,20,200.7,10,3612.55
+2024,1,South,Sports,Yoga Mat,44,211.42,15,7907.07
+2024,2,North,Food & Beverage,Juice,2,23.95,0,47.9
+2024,3,East,Clothing,Shoes,37,217.07,0,8031.41
+2024,10,North,Electronics,Tablet,24,999.02,0,23976.46
+2023,7,West,Electronics,Smartphone,47,893.91,0,42013.64
+2024,2,North,Food & Beverage,Water,8,44.28,0,354.22
+2023,2,West,Sports,Dumbbells,26,199.89,0,5197.07
+2023,8,West,Clothing,T-Shirt,12,118.57,10,1280.59
+2024,5,East,Food & Beverage,Coffee,5,34.85,0,174.26
+2023,9,East,Clothing,Jeans,41,224.2,10,8273.0
+2024,11,North,Sports,Dumbbells,34,204.66,0,6958.52
+2023,9,East,Furniture,Table,19,697.56,0,13253.64
+2024,12,South,Electronics,Smart Watch,7,920.6,0,6444.21
+2023,1,East,Sports,Cricket Bat,44,142.35,5,5950.09
+2023,3,South,Clothing,Jeans,26,219.18,15,4843.82
+2024,9,West,Food & Beverage,Water,5,30.57,5,145.22
+2024,7,East,Food & Beverage,Snacks,46,38.23,20,1407.05
+2024,7,North,Sports,Dumbbells,47,151.4,20,5692.82
+2023,4,South,Food & Beverage,Juice,13,29.44,0,382.71
+2024,4,North,Sports,Yoga Mat,27,288.74,5,7406.1
+2023,2,East,Clothing,Dress,13,154.63,0,2010.14
+2023,7,North,Furniture,Bookshelf,49,576.92,0,28269.32
+2024,7,South,Food & Beverage,Snacks,1,29.96,5,28.47
+2023,6,East,Furniture,Bed,22,587.42,10,11630.83
+2024,10,South,Clothing,Jeans,24,147.41,0,3537.85
+2024,3,North,Sports,Yoga Mat,39,246.81,0,9625.51
+2023,2,South,Food & Beverage,Tea,47,26.65,15,1064.49
+2023,5,North,Electronics,Smart Watch,35,948.54,5,31538.96
+2024,9,South,Clothing,T-Shirt,25,223.53,0,5588.36
+2023,6,South,Sports,Football,39,255.92,0,9980.99
+2024,6,East,Food & Beverage,Juice,32,27.58,0,882.56
+2024,9,East,Sports,Cricket Bat,33,176.27,0,5816.75
+2024,2,South,Food & Beverage,Water,5,22.68,10,102.05
+2023,10,South,Clothing,Jacket,22,185.34,20,3261.96
+2024,7,West,Clothing,T-Shirt,8,174.66,0,1397.26
+2023,9,East,Sports,Dumbbells,16,205.52,5,3123.85
+2024,8,South,Food & Beverage,Coffee,3,43.25,0,129.76
+2024,5,North,Food & Beverage,Juice,40,39.45,0,1577.86
+2024,2,East,Sports,Yoga Mat,39,278.35,10,9770.08
+2023,4,East,Food & Beverage,Snacks,23,27.31,0,628.24
+2023,9,West,Sports,Football,11,272.05,0,2992.5
+2023,6,West,Clothing,Dress,22,164.64,20,2897.59
+2024,1,North,Sports,Yoga Mat,38,270.79,0,10290.09
+2024,4,East,Clothing,Jacket,9,143.7,0,1293.33
+2024,4,North,Furniture,Table,10,678.99,0,6789.92
+2024,1,East,Electronics,Headphones,16,1049.48,0,16791.65
+2023,9,South,Furniture,Sofa,34,377.27,0,12827.14
+2024,12,North,Electronics,Headphones,32,940.35,20,24072.86
+2024,6,North,Food & Beverage,Tea,29,21.42,10,559.18
+2024,2,East,Furniture,Sofa,25,373.27,20,7465.31
+2023,9,South,Sports,Cricket Bat,21,159.42,0,3347.85
+2023,4,East,Furniture,Bookshelf,40,675.59,10,24321.17
+2024,12,East,Food & Beverage,Water,39,38.38,10,1347.27
+2024,12,South,Sports,Tennis Racket,14,168.3,0,2356.23
+2024,5,North,Sports,Football,38,181.57,10,6209.7
+2024,5,North,Clothing,Shoes,45,222.1,15,8495.51
+2024,1,South,Sports,Yoga Mat,11,212.7,15,1988.75
+2024,2,North,Sports,Football,48,257.98,5,11763.76
+2024,6,South,Electronics,Smart Watch,21,1171.98,0,24611.63
+2024,2,West,Electronics,Laptop,48,722.99,15,29497.96
+2023,12,East,Clothing,Dress,34,151.36,5,4888.99
+2023,8,North,Electronics,Laptop,19,627.64,20,9540.19
+2023,7,North,Sports,Dumbbells,1,151.53,0,151.53
+2024,8,South,Electronics,Smart Watch,31,749.78,0,23243.27
+2024,11,North,Furniture,Sofa,5,569.85,15,2421.85
+2024,8,West,Clothing,Dress,40,179.96,0,7198.39
+2024,4,North,Clothing,Jacket,41,182.27,5,7099.36
+2023,12,East,Clothing,Jeans,40,118.67,5,4509.64
+2024,1,North,Food & Beverage,Tea,18,26.39,0,475.03
+2024,2,South,Furniture,Bookshelf,30,721.33,10,19475.83
+2024,3,East,Furniture,Chair,32,476.77,15,12968.12
+2023,5,South,Food & Beverage,Coffee,21,44.48,10,840.7
+2023,6,South,Food & Beverage,Juice,25,43.5,0,1087.43
+2023,4,North,Clothing,Jeans,31,163.61,0,5071.83
+2023,5,South,Food & Beverage,Water,33,33.2,0,1095.62
+2023,12,North,Furniture,Bed,25,654.45,0,16361.22
+2024,1,North,Clothing,Jeans,5,210.77,0,1053.87
+2024,9,East,Furniture,Table,21,643.23,10,12157.02
+2024,9,South,Furniture,Table,36,352.09,10,11407.78
+2024,9,North,Food & Beverage,Coffee,20,28.85,0,576.93
+2024,4,North,Furniture,Bed,10,704.48,5,6692.54
+2023,7,North,Sports,Dumbbells,10,239.13,0,2391.34
+2023,7,North,Electronics,Smart Watch,4,886.47,10,3191.29
+2024,4,East,Sports,Football,24,248.23,15,5063.99
+2024,3,South,Food & Beverage,Snacks,24,29.02,10,626.87
+2024,4,South,Sports,Yoga Mat,49,209.44,0,10262.71
+2023,11,East,Food & Beverage,Coffee,11,38.61,0,424.67
+2024,4,East,Electronics,Laptop,47,635.74,5,28385.57
+2024,10,East,Food & Beverage,Juice,5,25.43,0,127.14
+2024,1,North,Clothing,Jacket,45,188.72,20,6793.94
+2024,3,North,Furniture,Bed,26,699.09,15,15449.94
+2024,10,West,Sports,Yoga Mat,5,252.96,10,1138.33
+2024,9,South,Clothing,Jacket,6,111.87,0,671.24
+2024,4,South,Food & Beverage,Snacks,25,43.96,0,1098.97
+2023,12,North,Food & Beverage,Tea,35,27.61,10,869.86
+2024,6,West,Clothing,Jeans,9,163.51,0,1471.58
+2023,9,West,Food & Beverage,Tea,4,28.56,10,102.83
+2023,7,West,Clothing,Jacket,42,204.34,10,7724.21
+2023,2,West,Electronics,Smart Watch,3,1024.1,0,3072.3
+2024,5,South,Electronics,Tablet,12,783.68,0,9404.21
+2023,10,North,Clothing,Shoes,7,187.05,5,1243.89
+2023,10,West,Sports,Dumbbells,41,266.67,5,10386.87
+2023,5,South,Clothing,Jeans,2,184.7,0,369.41
+2023,3,West,Clothing,Jeans,39,170.45,0,6647.62
+2023,3,South,Food & Beverage,Juice,49,25.83,0,1265.8
+2024,4,South,Food & Beverage,Tea,15,25.92,15,330.44
+2024,9,North,Food & Beverage,Snacks,28,39.53,0,1106.79
+2024,1,West,Electronics,Tablet,35,627.5,10,19766.35
+2023,3,South,Electronics,Tablet,11,690.41,5,7214.79
+2023,5,East,Food & Beverage,Snacks,8,40.15,0,321.2
+2024,6,South,Clothing,Jeans,2,143.01,15,243.12
+2024,8,North,Furniture,Sofa,33,589.25,0,19445.09
+2024,5,West,Sports,Yoga Mat,30,238.45,0,7153.43
+2024,7,East,Electronics,Headphones,1,827.37,20,661.89
+2024,12,South,Sports,Dumbbells,31,244.98,0,7594.42
+2023,4,North,Sports,Cricket Bat,20,282.44,0,5648.83
+2024,9,North,Sports,Tennis Racket,38,226.53,10,7747.22
+2024,12,South,Food & Beverage,Coffee,9,29.59,5,252.97
+2024,10,South,Furniture,Bookshelf,21,395.18,0,8298.72
+2023,2,South,Electronics,Smart Watch,47,682.41,10,28865.8
+2023,11,West,Electronics,Smart Watch,33,640.81,10,19032.04
+2023,12,East,Clothing,Jacket,39,125.06,10,4389.46
+2023,9,East,Electronics,Tablet,38,790.64,0,30044.39
+2024,4,South,Electronics,Smart Watch,36,1117.57,10,36209.3
+2023,2,East,Furniture,Bookshelf,33,699.69,0,23089.79
+2024,6,South,Furniture,Sofa,36,502.64,0,18095.21
+2024,9,South,Furniture,Sofa,24,360.87,20,6928.7
+2024,3,West,Electronics,Tablet,19,1075.14,0,20427.67
+2024,9,East,Electronics,Tablet,19,1118.56,0,21252.69
+2024,1,North,Sports,Dumbbells,9,141.98,5,1213.97
+2023,9,North,Electronics,Tablet,14,1035.64,0,14499.01
+2023,9,West,Food & Beverage,Snacks,46,29.17,20,1073.45
+2023,12,North,Sports,Cricket Bat,11,299.27,15,2798.17
+2023,5,North,Sports,Dumbbells,44,158.39,0,6969.13
+2024,1,East,Sports,Cricket Bat,24,292.93,0,7030.37
+2023,9,South,Food & Beverage,Snacks,26,24.96,0,648.85
+2023,9,South,Sports,Tennis Racket,4,248.23,0,992.91
+2024,6,South,Food & Beverage,Snacks,2,27.52,5,52.28
+2024,6,North,Electronics,Laptop,22,722.81,0,15901.83
+2024,3,West,Food & Beverage,Tea,42,44.32,0,1861.3
+2024,3,North,Electronics,Tablet,45,863.54,5,36916.53
+2023,8,North,Sports,Cricket Bat,20,157.28,0,3145.68
+2023,10,East,Sports,Dumbbells,41,203.52,0,8344.42
+2023,3,North,Electronics,Laptop,39,927.86,0,36186.5
+2024,1,South,Furniture,Sofa,44,641.94,15,24008.71
+2023,1,North,Sports,Dumbbells,26,292.81,15,6471.09
+2023,7,North,Electronics,Tablet,47,1117.82,0,52537.66
+2023,2,South,Food & Beverage,Coffee,19,35.31,5,637.38
+2023,3,South,Electronics,Laptop,41,1162.7,10,42903.79
+2023,11,South,Electronics,Smartphone,10,881.38,0,8813.78
+2024,3,North,Electronics,Laptop,6,637.16,20,3058.36
+2023,12,North,Furniture,Table,43,544.4,5,22238.75
+2023,1,North,Clothing,Shoes,31,160.99,15,4242.16
+2024,2,East,Food & Beverage,Water,35,22.86,5,760.19
+2023,3,North,Clothing,Dress,28,174.51,10,4397.7
+2024,6,South,Furniture,Table,33,560.33,5,17566.19
+2024,5,East,Food & Beverage,Water,1,29.3,0,29.3
+2023,12,East,Sports,Football,43,201.74,10,7807.33
+2024,5,North,Furniture,Chair,34,686.69,5,22180.07
+2023,2,North,Electronics,Headphones,30,577.62,5,16462.27
+2024,11,South,Furniture,Bed,43,505.19,0,21723.37
+2024,5,North,Clothing,Jacket,42,213.01,0,8946.42
+2024,7,South,Clothing,Dress,4,224.38,5,852.66
+2023,4,East,Sports,Dumbbells,45,295.32,10,11960.41
+2023,2,South,Sports,Dumbbells,22,179.51,15,3356.75
+2024,3,West,Furniture,Table,49,552.98,10,24386.35
+2023,4,West,Sports,Yoga Mat,1,232.87,0,232.87
+2024,11,East,Furniture,Bed,17,643.83,0,10945.13
+2023,7,South,Electronics,Smartphone,8,585.25,5,4447.93
+2023,11,North,Food & Beverage,Juice,34,38.33,5,1238.11
+2024,7,East,Food & Beverage,Water,5,40.06,0,200.31
+2023,3,West,Clothing,Dress,26,222.72,5,5501.15
+2024,1,North,Clothing,Dress,24,157.95,10,3411.65
+2023,3,East,Electronics,Tablet,14,851.83,5,11329.3
+2024,9,South,Food & Beverage,Water,45,31.54,15,1206.39
+2024,7,South,Furniture,Sofa,32,721.7,0,23094.49
+2024,5,North,Furniture,Table,12,671.77,0,8061.3
+2024,8,West,Electronics,Tablet,49,617.48,0,30256.51
+2023,5,South,Furniture,Chair,15,407.14,10,5496.39
+2024,1,East,Sports,Yoga Mat,35,238.18,0,8336.18
+2024,4,North,Electronics,Smartphone,31,602.25,0,18669.64
+2023,2,East,Furniture,Bookshelf,19,559.03,0,10621.58
+2024,6,East,Electronics,Smartphone,2,606.66,5,1152.65
+2023,8,North,Food & Beverage,Tea,14,24.66,0,345.18
+2023,1,West,Sports,Dumbbells,30,296.64,10,8009.2
+2023,6,East,Sports,Tennis Racket,17,255.17,15,3687.16
+2024,6,West,Clothing,Jeans,20,186.91,0,3738.28
+2024,6,South,Food & Beverage,Snacks,4,24.43,10,87.94
+2024,2,South,Clothing,Dress,34,191.61,0,6514.62
+2023,10,North,Electronics,Laptop,26,1017.62,5,25135.33
+2023,6,South,Electronics,Smartphone,44,1034.18,0,45503.86
+2023,3,South,Furniture,Chair,27,696.62,5,17868.28
+2024,1,South,Clothing,Jacket,48,217.36,10,9389.89
+2024,1,North,Electronics,Smartphone,27,1100.32,10,26737.76
+2023,5,West,Sports,Dumbbells,24,261.77,20,5025.91
+2023,3,North,Electronics,Laptop,12,1199.66,0,14395.9
+2024,2,South,Food & Beverage,Coffee,14,39.5,0,552.98
+2023,4,South,Electronics,Smart Watch,2,695.68,10,1252.22
+2023,7,East,Furniture,Chair,45,468.12,0,21065.43
+2024,6,East,Food & Beverage,Tea,44,30.48,10,1207.13
+2023,11,North,Electronics,Headphones,13,597.18,0,7763.33
+2024,5,North,Clothing,Shoes,46,134.03,20,4932.18
+2023,10,North,Clothing,T-Shirt,25,193.34,0,4833.6
+2023,11,North,Food & Beverage,Snacks,36,22.0,0,791.99
+2024,1,South,Electronics,Headphones,28,1184.65,0,33170.17
+2024,9,East,Sports,Football,37,182.49,0,6752.25
+2023,10,East,Sports,Cricket Bat,12,140.22,0,1682.6
+2023,3,West,Food & Beverage,Water,32,42.57,10,1225.89
+2024,4,South,Electronics,Smart Watch,3,1014.49,20,2434.77
+2023,12,South,Clothing,Dress,44,111.94,20,3940.33
+2024,4,South,Electronics,Smart Watch,11,1176.17,0,12937.89
+2023,12,North,Electronics,Laptop,42,1133.49,15,40465.52
+2024,5,North,Furniture,Bed,40,712.57,0,28502.74
+2024,4,West,Furniture,Sofa,24,639.99,5,14591.83
+2023,2,East,Electronics,Smartphone,20,963.79,5,18312.01
+2023,2,South,Electronics,Smartphone,32,880.39,10,25355.13
+2024,3,South,Sports,Football,6,211.29,0,1267.72
+2023,11,West,Furniture,Bookshelf,11,506.74,10,5016.76
+2024,8,West,Electronics,Headphones,26,894.43,0,23255.06
+2023,7,West,Sports,Cricket Bat,38,239.57,20,7283.08
+2023,11,East,Food & Beverage,Snacks,34,37.76,0,1283.82
+2024,10,East,Clothing,Jeans,30,191.2,0,5735.99
+2024,11,East,Electronics,Tablet,24,1048.69,15,21393.29
+2023,4,West,Food & Beverage,Coffee,28,43.23,0,1210.4
+2024,12,North,Furniture,Bed,2,555.87,15,944.98
+2024,3,North,Sports,Tennis Racket,13,140.07,20,1456.74
+2023,9,West,Furniture,Table,7,498.69,0,3490.83
+2023,7,North,Sports,Tennis Racket,26,197.14,10,4613.06
+2024,11,East,Food & Beverage,Water,4,41.33,20,132.27
+2024,7,West,Clothing,Shoes,11,195.21,0,2147.34
+2023,8,North,Electronics,Laptop,41,1168.29,5,45505.05
+2024,12,South,Furniture,Sofa,19,407.53,5,7355.84
+2023,4,South,Clothing,Shoes,42,211.67,5,8445.49
+2024,3,North,Sports,Dumbbells,39,145.25,10,5098.26
+2023,3,North,Furniture,Bookshelf,1,513.76,15,436.7
+2024,8,East,Sports,Yoga Mat,42,271.97,5,10851.45
+2023,7,North,Electronics,Smart Watch,5,810.77,5,3851.14
+2024,12,East,Electronics,Laptop,6,594.97,20,2855.84
+2024,3,South,Sports,Dumbbells,47,170.58,0,8017.21
+2023,5,East,Furniture,Bookshelf,23,593.85,15,11609.81
+2024,3,North,Sports,Cricket Bat,48,284.31,15,11599.87
+2023,11,North,Sports,Dumbbells,31,260.61,0,8079.0
+2024,10,North,Clothing,T-Shirt,17,177.19,0,3012.17
+2023,6,East,Electronics,Tablet,1,1013.43,0,1013.43
+2024,2,South,Electronics,Laptop,15,1017.17,5,14494.66
+2023,9,East,Electronics,Smartphone,34,1076.53,0,36601.86
+2023,3,West,Sports,Yoga Mat,49,256.33,5,11932.12
+2024,4,South,Electronics,Laptop,32,1030.04,0,32961.41
+2024,8,West,Furniture,Sofa,33,738.1,5,23139.52
+2023,6,South,Food & Beverage,Juice,33,44.21,0,1458.89
+2024,6,East,Electronics,Smart Watch,13,1175.37,10,13751.81
+2024,11,North,Furniture,Bookshelf,25,412.91,0,10322.73
+2023,8,South,Clothing,Jacket,14,179.98,5,2393.8
+2024,8,North,Furniture,Sofa,33,569.54,0,18794.93
+2024,1,South,Furniture,Bed,33,522.22,15,14648.16
+2024,2,South,Sports,Tennis Racket,41,249.67,0,10236.51
+2024,4,West,Clothing,Dress,7,180.87,0,1266.12
+2024,8,North,Furniture,Bed,10,715.89,0,7158.92
+2024,6,North,Sports,Football,5,296.63,5,1409.01
+2023,1,East,Clothing,Jeans,49,152.71,0,7482.96
+2024,2,South,Clothing,Jeans,24,183.81,20,3529.17
+2024,6,North,Furniture,Sofa,27,522.15,10,12688.24
+2024,2,North,Furniture,Bookshelf,34,631.52,0,21471.58
+2023,6,South,Furniture,Table,36,449.81,0,16193.15
+2024,9,North,Food & Beverage,Coffee,15,26.11,20,313.37
+2024,4,East,Sports,Tennis Racket,30,248.82,5,7091.31
+2023,1,East,Electronics,Smart Watch,36,1161.38,0,41809.57
+2024,6,East,Electronics,Smart Watch,38,625.21,0,23758.04
+2023,5,West,Clothing,Jacket,25,157.08,0,3927.06
+2023,10,East,Sports,Tennis Racket,28,238.13,10,6000.79
+2023,8,East,Clothing,Jeans,49,203.2,0,9957.01
+2023,5,North,Food & Beverage,Coffee,48,42.87,0,2057.67
+2023,1,North,Clothing,Jacket,16,114.74,20,1468.65
+2024,3,West,Clothing,Jeans,13,199.41,0,2592.36
+2024,3,South,Electronics,Tablet,42,833.6,0,35011.08
+2024,12,South,Furniture,Chair,33,708.14,10,21031.71
+2023,10,South,Furniture,Bed,38,521.04,5,18809.56
+2024,12,West,Food & Beverage,Juice,34,33.0,10,1009.86
+2024,6,North,Clothing,T-Shirt,7,111.74,5,743.08
+2023,7,North,Food & Beverage,Snacks,14,21.28,5,282.97
+2024,10,North,Sports,Dumbbells,21,259.48,10,4904.25
+2023,5,North,Food & Beverage,Juice,4,43.19,5,164.12
+2024,10,South,Clothing,T-Shirt,24,199.72,0,4793.16
+2024,1,East,Sports,Yoga Mat,39,177.09,0,6906.33
+2023,3,North,Sports,Cricket Bat,22,223.46,10,4424.43
+2024,3,West,Electronics,Headphones,22,749.4,5,15662.53
+2023,7,North,Sports,Yoga Mat,17,258.5,15,3735.33
+2024,6,South,Sports,Yoga Mat,33,195.24,5,6120.67
+2023,10,North,Clothing,Jacket,36,119.21,0,4291.55
+2024,12,South,Furniture,Sofa,8,744.5,5,5658.19
+2024,10,South,Electronics,Laptop,47,1042.3,0,48988.13
+2024,1,South,Clothing,Jacket,29,168.9,0,4898.11
+2024,7,North,Electronics,Smart Watch,24,1002.93,0,24070.25
+2024,7,West,Sports,Football,49,292.23,10,12887.37
+2023,3,North,Electronics,Tablet,29,962.19,10,25113.24
+2024,9,East,Food & Beverage,Coffee,1,32.16,15,27.34
+2023,6,North,Electronics,Tablet,7,848.83,0,5941.8
+2023,3,West,Clothing,T-Shirt,46,151.54,15,5925.18
+2024,6,North,Furniture,Table,12,422.69,10,4565.04
+2024,2,East,Food & Beverage,Snacks,13,40.29,5,497.6
+2023,3,North,Sports,Tennis Racket,3,196.08,0,588.25
+2023,4,South,Furniture,Bookshelf,31,633.51,0,19638.69
+2023,1,East,Furniture,Table,28,602.8,0,16878.27
+2024,10,East,Electronics,Headphones,37,893.49,0,33059.01
+2023,5,North,Clothing,Dress,44,194.07,0,8539.1
+2023,10,South,Electronics,Headphones,16,1045.58,5,15892.78
+2024,5,West,Clothing,Dress,42,141.83,5,5658.96
+2024,11,North,Furniture,Sofa,30,697.46,10,18831.31
+2024,2,East,Furniture,Chair,26,530.31,20,11030.46
+2023,6,North,Electronics,Laptop,30,704.03,5,20064.76
+2024,11,East,Food & Beverage,Water,7,27.35,10,172.31
+2024,4,East,Food & Beverage,Snacks,33,31.38,0,1035.42
+2024,5,West,Sports,Dumbbells,46,246.7,0,11348.0
+2024,6,South,Furniture,Bed,2,649.2,15,1103.64
+2023,11,West,Sports,Tennis Racket,31,268.22,10,7483.22
+2023,1,South,Furniture,Bed,11,494.17,10,4892.29
+2024,3,East,Furniture,Bookshelf,38,356.86,20,10848.54
+2024,11,North,Electronics,Headphones,35,1160.58,5,38589.44
+2023,4,South,Sports,Football,29,261.08,5,7192.67
+2024,4,South,Clothing,Shoes,19,209.21,0,3974.98
+2023,11,South,Clothing,Dress,21,222.73,10,4209.68
+2024,9,East,Electronics,Smartphone,11,1167.49,15,10916.02
+2023,11,North,Furniture,Table,44,550.14,10,21785.69
+2023,6,North,Electronics,Laptop,1,967.0,5,918.65
+2024,2,East,Food & Beverage,Tea,48,21.6,0,1036.76
+2024,3,West,Food & Beverage,Snacks,26,30.65,0,796.78
+2024,4,North,Sports,Cricket Bat,26,258.49,0,6720.75
+2024,8,North,Furniture,Bookshelf,30,716.27,10,19339.26
+2024,8,West,Furniture,Bed,27,644.97,0,17414.2
+2024,5,North,Electronics,Tablet,17,958.48,20,13035.38
+2023,5,South,Sports,Yoga Mat,12,270.72,15,2761.3
+2024,2,East,Sports,Tennis Racket,7,173.73,0,1216.09
+2024,10,North,Food & Beverage,Tea,15,24.53,20,294.42
+2023,8,North,Electronics,Headphones,46,963.57,0,44324.3
+2024,1,North,Food & Beverage,Tea,13,22.5,0,292.52
+2023,8,South,Food & Beverage,Tea,23,23.37,15,456.81
+2024,5,East,Furniture,Bookshelf,38,662.22,0,25164.45
+2023,7,North,Furniture,Bookshelf,1,533.83,0,533.83
+2023,2,North,Electronics,Smartphone,22,1024.0,5,21401.68
+2023,10,East,Furniture,Bookshelf,15,565.21,15,7206.42
+2023,10,West,Electronics,Laptop,21,873.21,10,16503.69
+2023,12,East,Food & Beverage,Snacks,35,40.19,0,1406.76
+2023,8,East,Food & Beverage,Juice,45,43.83,0,1972.56
+2024,10,East,Furniture,Bed,31,511.11,20,12675.54
+2023,6,East,Electronics,Smart Watch,38,1107.01,0,42066.39
+2024,6,South,Furniture,Bookshelf,16,464.28,20,5942.82
+2024,11,West,Electronics,Tablet,49,1026.86,5,47800.18
+2023,9,East,Sports,Yoga Mat,21,279.85,0,5876.88
+2024,10,East,Food & Beverage,Water,49,36.06,10,1590.06
+2024,1,East,Food & Beverage,Coffee,8,43.1,0,344.78
+2023,7,East,Furniture,Table,49,659.01,10,29062.19
+2023,7,South,Clothing,Jeans,32,150.1,10,4322.78
+2024,5,East,Clothing,Shoes,17,166.27,10,2543.93
+2023,5,South,Electronics,Headphones,30,912.74,5,26013.16
+2024,2,North,Electronics,Headphones,9,775.04,5,6626.63
+2023,8,East,Sports,Cricket Bat,12,200.76,15,2047.75
+2023,1,East,Furniture,Sofa,32,572.58,15,15574.24
+2024,3,East,Clothing,Shoes,8,198.03,0,1584.23
+2023,2,South,Furniture,Chair,40,723.28,0,28931.28
+2024,12,North,Electronics,Tablet,38,1166.18,15,37667.72
+2024,4,West,Food & Beverage,Tea,13,21.25,10,248.59
+2024,3,East,Electronics,Headphones,35,651.04,0,22786.52
+2023,8,North,Food & Beverage,Coffee,12,25.46,0,305.49
+2024,8,North,Food & Beverage,Snacks,31,24.61,20,610.36
+2024,8,North,Electronics,Smartphone,42,1139.05,10,43056.11
+2023,5,West,Clothing,Jacket,27,111.67,0,3015.16
+2023,10,East,Food & Beverage,Coffee,34,41.55,0,1412.6
+2024,7,South,Food & Beverage,Snacks,1,31.56,10,28.41
+2023,4,East,Furniture,Table,22,419.34,5,8764.15
+2024,10,South,Food & Beverage,Water,15,31.41,0,471.18
+2023,1,South,Electronics,Smartphone,48,699.46,0,33574.16
+2024,3,North,Furniture,Table,40,612.81,15,20835.61
+2024,1,South,Clothing,Jeans,11,201.12,0,2212.29
+2023,8,South,Sports,Dumbbells,45,233.61,0,10512.56
+2023,12,East,Furniture,Table,30,695.39,0,20861.59
+2024,6,East,Clothing,Shoes,30,136.16,20,3267.85
+2023,4,North,Sports,Football,12,223.77,0,2685.29
+2024,10,North,Sports,Cricket Bat,42,271.77,15,9702.13
+2023,1,East,Furniture,Bed,26,412.41,15,9114.36
+2023,8,North,Sports,Tennis Racket,15,271.78,0,4076.7
+2024,12,North,Electronics,Smart Watch,5,1157.6,10,5209.2
+2024,5,North,Electronics,Smartphone,20,719.85,10,12957.38
+2024,9,South,Clothing,Jeans,14,113.21,5,1505.75
+2023,3,North,Furniture,Sofa,35,491.87,5,16354.56
+2023,1,West,Clothing,Dress,43,220.47,5,9006.26
+2024,5,South,Food & Beverage,Water,15,30.49,0,457.29
+2023,4,West,Furniture,Bookshelf,26,417.28,15,9221.92
+2023,7,North,Furniture,Sofa,2,704.47,20,1127.16
+2024,3,South,Furniture,Table,10,475.93,0,4759.3
+2023,2,South,Sports,Dumbbells,45,245.29,0,11038.0
+2023,4,South,Clothing,Shoes,23,165.06,5,3606.5
+2024,4,South,Clothing,T-Shirt,48,211.12,5,9627.19
+2023,4,East,Clothing,Jacket,4,133.07,0,532.27
+2023,7,South,Furniture,Chair,13,746.13,0,9699.73
+2024,1,East,Food & Beverage,Snacks,49,28.31,0,1387.08
+2023,5,West,Clothing,Jacket,23,155.06,0,3566.45
+2023,10,East,Sports,Cricket Bat,46,202.9,0,9333.24
+2024,4,East,Electronics,Laptop,34,609.16,0,20711.33
+2023,7,West,Sports,Dumbbells,17,177.04,15,2558.17
+2023,6,South,Food & Beverage,Coffee,11,31.08,0,341.88
+2023,6,East,Furniture,Bed,44,475.48,0,20921.23
+2023,4,South,Clothing,Dress,2,112.43,5,213.61
+2023,11,South,Food & Beverage,Snacks,17,26.43,15,381.85
+2024,12,North,Sports,Football,29,240.23,0,6966.76
+2023,5,West,Clothing,Shoes,3,163.13,10,440.44
+2024,5,North,Food & Beverage,Juice,37,39.24,0,1452.02
+2024,4,North,Food & Beverage,Coffee,22,24.01,0,528.3
+2023,2,South,Food & Beverage,Water,43,36.4,0,1565.03
+2023,9,South,Food & Beverage,Snacks,19,36.55,15,590.36
+2024,4,East,Electronics,Headphones,18,588.99,10,9541.61
+2023,4,North,Furniture,Bed,44,382.49,20,13463.71
+2023,3,West,Clothing,Dress,21,208.93,0,4387.58
+2024,10,South,Sports,Football,2,192.85,5,366.41
+2023,11,North,Sports,Tennis Racket,21,264.72,0,5559.18
+2023,1,North,Clothing,Dress,28,128.4,10,3235.71
+2024,10,East,Sports,Football,4,156.45,0,625.82
+2024,3,West,Clothing,Jacket,3,186.18,5,530.61
+2024,12,East,Clothing,T-Shirt,30,150.37,0,4511.16
+2023,8,East,Sports,Football,13,245.78,10,2875.66
+2024,4,East,Sports,Dumbbells,43,158.15,20,5440.38
+2023,8,West,Clothing,T-Shirt,12,108.34,10,1170.09
+2024,7,West,Electronics,Smartphone,2,832.89,5,1582.5
+2023,2,East,Furniture,Table,15,706.15,5,10062.69
+2024,5,North,Sports,Dumbbells,24,194.55,20,3735.42
+2024,6,West,Food & Beverage,Snacks,16,44.87,10,646.07
+2024,2,East,Electronics,Smart Watch,3,722.33,10,1950.28
+2023,8,East,Furniture,Bed,14,526.95,0,7377.25
+2024,7,East,Food & Beverage,Coffee,32,40.52,20,1037.37
+2024,11,South,Food & Beverage,Tea,23,38.49,10,796.84
+2023,3,North,Furniture,Chair,28,451.79,0,12650.19
+2023,5,West,Sports,Tennis Racket,29,153.61,5,4231.93
+2023,11,West,Clothing,Shoes,8,116.4,0,931.17
+2024,10,South,Furniture,Sofa,35,706.53,5,23492.03
+2024,1,South,Clothing,Shoes,29,208.15,5,5734.44
+2023,3,East,Furniture,Chair,27,397.82,5,10204.21
+2024,3,West,Food & Beverage,Coffee,19,38.53,10,658.79
+2024,6,North,Sports,Dumbbells,47,238.74,15,9537.54
+2024,10,East,Furniture,Bookshelf,26,469.23,0,12199.99
+2023,7,East,Electronics,Headphones,12,863.47,0,10361.58
+2024,11,North,Furniture,Table,34,549.25,10,16807.11
+2023,1,East,Food & Beverage,Coffee,40,34.07,0,1362.98
+2024,12,West,Furniture,Bed,38,572.59,0,21758.26
+2024,8,North,Sports,Dumbbells,13,262.64,10,3072.94
+2024,11,East,Electronics,Headphones,49,992.71,0,48642.65
+2024,7,North,Food & Beverage,Coffee,28,34.91,0,977.58
+2024,4,South,Electronics,Smart Watch,14,599.11,5,7968.12
+2023,8,South,Furniture,Bookshelf,38,504.91,10,17267.91
+2023,7,North,Food & Beverage,Tea,42,38.53,0,1618.34
+2023,9,North,Electronics,Laptop,48,932.31,5,42513.4
+2024,5,North,Food & Beverage,Coffee,34,21.91,10,670.57
+2023,2,East,Clothing,Dress,35,118.98,0,4164.21
+2023,11,South,Food & Beverage,Tea,32,42.79,0,1369.36
+2023,11,North,Food & Beverage,Water,31,35.3,0,1094.19
+2023,6,West,Clothing,T-Shirt,2,180.61,15,307.04
+2023,7,North,Clothing,Jeans,1,143.77,20,115.02
+2024,12,South,Clothing,Shoes,24,153.65,5,3503.24
+2023,10,West,Sports,Cricket Bat,12,292.09,0,3505.02
+2023,1,North,Electronics,Smart Watch,15,950.64,0,14259.62
+2024,11,East,Food & Beverage,Tea,44,39.05,20,1374.6
+2024,11,North,Food & Beverage,Juice,18,27.35,5,467.64
+2023,10,West,Clothing,Dress,21,154.7,20,2598.91
+2023,1,North,Food & Beverage,Snacks,45,40.67,15,1555.65
+2024,11,North,Sports,Football,39,199.81,10,7013.31
+2023,12,North,Furniture,Sofa,15,589.2,0,8838.05
+2024,8,South,Sports,Dumbbells,20,215.91,0,4318.19
+2024,3,East,Furniture,Bed,9,573.15,20,4126.68
+2023,8,North,Electronics,Smartphone,37,848.76,0,31404.25
+2023,9,West,Electronics,Laptop,26,1044.33,10,24437.21
+2023,6,North,Food & Beverage,Coffee,5,43.78,0,218.88
+2023,2,East,Sports,Tennis Racket,28,242.69,5,6455.58
+2024,4,East,Electronics,Headphones,34,586.51,20,15953.18
+2024,4,North,Sports,Dumbbells,18,267.6,10,4335.16
+2023,12,South,Sports,Football,13,184.9,0,2403.65
+2024,5,West,Furniture,Sofa,46,734.65,10,30414.36
+2024,7,South,Electronics,Laptop,23,570.67,0,13125.47
+2023,11,South,Food & Beverage,Snacks,19,33.53,0,636.98
+2023,2,East,Electronics,Smart Watch,35,854.17,10,26906.44
+2023,12,East,Food & Beverage,Snacks,46,21.27,10,880.41
+2023,9,West,Sports,Football,1,196.7,0,196.7
+2024,11,South,Furniture,Sofa,23,447.52,10,9263.68
+2023,8,North,Furniture,Bed,47,360.08,0,16923.74
+2023,11,East,Clothing,Dress,45,154.49,0,6951.98
+2023,4,South,Sports,Dumbbells,28,235.89,5,6274.62
+2023,6,North,Electronics,Smartphone,38,618.44,0,23500.63
+2023,3,North,Clothing,Jacket,24,108.71,10,2348.17
+2024,3,North,Food & Beverage,Water,1,25.71,0,25.71
+2023,2,East,Food & Beverage,Juice,19,40.4,10,690.87
+2023,3,East,Furniture,Chair,34,422.47,10,12927.54
+2023,6,South,Clothing,Jeans,6,178.85,0,1073.1
+2024,4,South,Clothing,Jeans,24,153.04,15,3121.97
+2024,10,South,Food & Beverage,Coffee,17,21.48,0,365.22
+2023,4,South,Food & Beverage,Water,18,42.26,15,646.61
+2024,9,East,Food & Beverage,Tea,3,22.18,0,66.54
+2023,5,North,Electronics,Smart Watch,42,1109.83,5,44282.28
+2023,8,North,Food & Beverage,Water,7,28.5,5,189.54
+2023,3,South,Sports,Dumbbells,31,250.66,20,6216.49
+2023,9,North,Food & Beverage,Coffee,39,36.17,10,1269.51
+2024,11,North,Furniture,Table,20,648.09,0,12961.72
+2023,8,North,Furniture,Bookshelf,4,668.02,0,2672.09
+2023,4,East,Furniture,Chair,30,485.7,0,14570.89
+2023,4,South,Furniture,Table,42,568.37,20,19097.21
+2024,9,East,Furniture,Table,24,389.0,15,7935.66
+2024,11,East,Electronics,Laptop,34,600.76,0,20425.78
+2024,5,West,Sports,Tennis Racket,39,260.29,15,8628.68
+2023,1,West,Food & Beverage,Juice,8,37.27,0,298.12
+2023,8,North,Furniture,Sofa,27,733.79,0,19812.3
+2023,10,West,Food & Beverage,Coffee,33,25.54,10,758.56
+2024,3,East,Electronics,Tablet,5,1187.99,20,4751.98
+2024,1,South,Furniture,Bookshelf,24,405.7,10,8763.09
+2023,4,East,Clothing,Jacket,8,188.42,10,1356.64
+2024,8,North,Sports,Cricket Bat,32,299.28,20,7661.46
+2024,12,North,Sports,Cricket Bat,29,223.29,5,6151.56
+2023,8,South,Sports,Dumbbells,2,151.74,10,273.13
+2024,5,South,Sports,Yoga Mat,35,283.21,15,8425.47
+2023,10,South,Electronics,Tablet,2,1155.73,10,2080.31
+2024,4,South,Electronics,Laptop,16,800.91,5,12173.76
+2023,2,West,Electronics,Smart Watch,43,1145.6,15,41871.72
+2024,1,North,Clothing,Shoes,7,216.46,5,1439.44
+2023,11,North,Food & Beverage,Snacks,32,38.06,0,1218.05
+2023,2,West,Food & Beverage,Snacks,42,27.59,10,1042.83
+2023,11,East,Clothing,Shoes,42,210.29,10,7949.12
+2023,4,South,Furniture,Table,7,543.29,20,3042.44
+2024,1,West,Clothing,T-Shirt,43,137.05,5,5598.45
+2023,10,South,Electronics,Tablet,6,775.89,15,3957.05
+2023,7,North,Electronics,Laptop,22,915.55,0,20142.14
+2024,4,West,Furniture,Bed,29,644.96,5,17768.76
+2024,1,North,Electronics,Smartphone,14,991.37,15,11797.32
+2023,2,South,Furniture,Sofa,1,678.5,5,644.58
+2023,11,West,Sports,Cricket Bat,16,167.01,15,2271.33
+2024,10,East,Clothing,Dress,43,106.73,15,3900.83
+2024,2,North,Food & Beverage,Water,45,30.44,5,1301.3
+2023,1,North,Furniture,Table,12,668.58,10,7220.62
+2024,5,North,Food & Beverage,Coffee,6,40.04,0,240.21
+2023,12,North,Electronics,Smartphone,26,1030.21,10,24107.0
+2023,2,East,Furniture,Chair,33,553.26,10,16431.72
+2023,3,East,Sports,Football,29,163.36,20,3790.03
+2023,2,East,Furniture,Table,7,678.13,5,4509.56
+2024,2,North,Food & Beverage,Tea,36,34.25,0,1232.87
+2023,10,West,Electronics,Smartphone,12,944.61,10,10201.74
+2024,11,North,Furniture,Bookshelf,2,501.29,5,952.45
+2024,6,East,Sports,Cricket Bat,26,190.58,0,4954.98
+2023,9,North,Sports,Tennis Racket,24,163.55,0,3925.11
+2024,9,West,Electronics,Smart Watch,24,756.91,20,14532.76
+2024,8,West,Sports,Football,11,178.44,5,1864.65
+2024,2,South,Sports,Football,48,188.23,5,8583.47
+2024,4,West,Electronics,Laptop,20,933.2,5,17730.83
+2023,11,South,Food & Beverage,Coffee,28,26.45,10,666.48
+2024,10,South,Food & Beverage,Tea,28,35.98,15,856.37
+2023,3,West,Furniture,Table,44,654.87,15,24492.13
+2023,10,East,Furniture,Sofa,8,667.57,20,4272.47
+2023,1,East,Food & Beverage,Water,25,30.65,10,689.51
+2024,6,South,Clothing,Shoes,20,127.37,10,2292.67
+2023,7,North,Furniture,Table,26,360.75,0,9379.42
+2023,10,South,Furniture,Bookshelf,2,520.84,5,989.6
+2024,8,South,Food & Beverage,Tea,34,37.0,5,1195.15
+2023,7,North,Food & Beverage,Tea,13,36.92,15,407.96
+2024,11,North,Food & Beverage,Tea,3,32.82,10,88.61
+2023,6,South,Food & Beverage,Juice,36,23.87,0,859.15
+2024,7,South,Furniture,Bed,48,583.57,0,28011.25
+2023,7,North,Sports,Tennis Racket,5,169.09,5,803.18
+2023,5,East,Clothing,Shoes,15,121.87,0,1827.98
+2023,9,East,Clothing,Shoes,38,207.95,10,7111.96
+2023,12,West,Furniture,Table,46,562.89,15,22008.97
+2023,3,East,Electronics,Laptop,12,596.68,0,7160.14
+2024,9,East,Clothing,Jeans,18,192.32,20,2769.35
+2023,8,East,Electronics,Smartphone,11,958.96,10,9493.73
+2024,11,South,Electronics,Smartphone,36,686.44,15,21004.93
+2024,6,South,Food & Beverage,Water,21,40.32,0,846.78
+2024,6,South,Food & Beverage,Coffee,44,28.58,15,1069.04
+2024,6,East,Clothing,T-Shirt,10,185.73,0,1857.31
+2023,8,North,Sports,Cricket Bat,18,151.98,0,2735.7
+2024,9,North,Food & Beverage,Tea,42,22.49,5,897.22
+2024,8,South,Furniture,Table,23,397.19,0,9135.35
+2023,1,North,Electronics,Smart Watch,34,954.7,15,27590.72
+2024,8,South,Sports,Football,30,198.69,0,5960.63
+2024,10,West,Food & Beverage,Coffee,36,33.4,0,1202.37
+2023,2,West,Electronics,Headphones,30,868.49,10,23449.26
+2023,5,West,Electronics,Headphones,8,670.02,5,5092.18
+2024,3,South,Clothing,Shoes,40,172.11,5,6540.03
+2024,12,North,Food & Beverage,Tea,13,41.66,10,487.38
+2024,12,West,Sports,Football,23,233.08,10,4824.66
+2024,10,East,Sports,Dumbbells,13,183.45,0,2384.82
+2023,4,East,Clothing,Dress,6,161.9,0,971.39
+2024,5,North,Clothing,Shoes,45,122.76,20,4419.18
+2024,4,North,Sports,Tennis Racket,16,269.37,0,4309.94
+2024,1,South,Food & Beverage,Snacks,9,33.92,20,244.23
+2023,2,North,Food & Beverage,Juice,39,43.59,10,1530.08
+2023,5,South,Furniture,Table,7,630.32,10,3971.04
+2023,6,North,Furniture,Table,5,509.65,0,2548.25
+2024,2,West,Clothing,Dress,40,145.66,5,5534.99
+2023,9,East,Clothing,Dress,18,193.9,5,3315.76
+2023,4,East,Electronics,Smartphone,41,645.34,0,26458.96
+2023,4,West,Food & Beverage,Tea,34,32.38,0,1101.04
+2024,11,South,Clothing,T-Shirt,35,174.27,10,5489.38
+2024,7,South,Clothing,T-Shirt,4,189.13,5,718.7
+2024,7,East,Clothing,T-Shirt,31,165.95,10,4630.11
+2023,8,South,Furniture,Sofa,26,582.83,10,13638.18
+2024,12,West,Furniture,Bookshelf,36,652.77,10,21149.78
+2023,12,West,Clothing,T-Shirt,12,170.97,5,1949.01
+2024,5,West,Food & Beverage,Tea,15,40.74,0,611.17
+2024,3,South,Sports,Cricket Bat,45,170.83,0,7687.27
+2023,12,East,Food & Beverage,Snacks,44,22.81,0,1003.52
+2023,10,North,Clothing,Shoes,13,111.3,5,1374.53
+2023,3,West,Clothing,Jacket,8,119.96,20,767.73
+2023,1,North,Sports,Dumbbells,31,206.31,20,5116.37
+2023,1,East,Furniture,Sofa,14,593.8,5,7897.57
+2024,12,West,Furniture,Chair,31,704.97,15,18575.95
+2024,8,East,Clothing,Jacket,23,111.06,5,2426.68
+2024,5,North,Electronics,Headphones,47,740.83,0,34819.11
+2023,10,East,Electronics,Laptop,35,612.85,0,21449.62
+2024,4,North,Sports,Dumbbells,45,279.15,5,11933.62
+2023,7,East,Furniture,Bed,17,600.09,20,8161.18
+2023,9,West,Clothing,Jeans,27,135.92,5,3486.24
+2024,7,East,Food & Beverage,Juice,7,33.8,5,224.77
+2024,5,West,Sports,Yoga Mat,12,275.2,0,3302.42
+2024,5,North,Food & Beverage,Juice,42,44.77,10,1692.19
+2023,1,North,Electronics,Tablet,15,578.52,0,8677.87
+2023,6,East,Food & Beverage,Snacks,19,29.11,10,497.81
+2023,10,East,Sports,Cricket Bat,32,243.73,5,7409.32
+2023,11,East,Clothing,Jacket,49,173.3,15,7218.14
+2023,6,North,Clothing,Dress,9,209.05,0,1881.42
+2024,12,East,Furniture,Sofa,4,684.98,0,2739.92
+2023,6,North,Food & Beverage,Snacks,23,23.87,0,548.98
+2023,9,South,Food & Beverage,Coffee,12,43.76,10,472.66
+2024,2,West,Clothing,Dress,10,167.7,10,1509.3
+2023,9,South,Electronics,Headphones,39,993.2,0,38734.73
+2024,2,North,Sports,Football,15,144.86,15,1846.92
+2024,6,West,Clothing,Jacket,3,113.27,5,322.82
+2024,4,South,Electronics,Smart Watch,39,1017.83,0,39695.49
+2023,9,East,Furniture,Bed,13,496.67,0,6456.73
+2023,4,South,Food & Beverage,Juice,37,22.63,0,837.42
+2024,4,East,Food & Beverage,Coffee,14,21.3,10,268.41
+2024,9,North,Food & Beverage,Coffee,13,30.82,0,400.66
+2023,11,East,Furniture,Sofa,3,467.57,5,1332.57
+2023,9,West,Sports,Yoga Mat,45,237.55,20,8551.77
+2023,3,East,Electronics,Laptop,5,891.7,10,4012.65
+2023,2,East,Sports,Football,8,144.33,5,1096.93
+2023,4,West,Sports,Football,34,181.3,5,5855.9
+2023,7,West,Electronics,Smart Watch,46,1056.56,15,41311.55
+2023,1,South,Food & Beverage,Coffee,8,34.86,10,250.97
+2024,6,North,Clothing,Shoes,37,157.2,0,5816.46
+2024,12,South,Clothing,Jeans,23,124.6,0,2865.86
+2024,9,West,Furniture,Table,5,609.82,15,2591.75
+2024,11,East,Sports,Yoga Mat,45,147.89,0,6655.02
+2023,5,North,Clothing,Shoes,28,178.25,15,4242.23
+2023,6,East,Clothing,Jacket,39,224.72,0,8764.11
+2024,6,East,Sports,Yoga Mat,11,256.05,15,2394.09
+2023,2,North,Clothing,Jacket,1,166.71,5,158.37
+2024,6,West,Food & Beverage,Coffee,3,26.1,0,78.31
+2023,5,South,Food & Beverage,Water,2,32.13,10,57.83
+2023,6,South,Clothing,Jeans,49,145.59,20,5707.04
+2023,10,East,Furniture,Table,21,614.89,10,11621.48
+2024,11,South,Food & Beverage,Tea,1,21.29,0,21.29
+2023,6,North,Sports,Tennis Racket,38,220.17,5,7948.01
+2023,1,South,Electronics,Tablet,7,683.2,0,4782.37
+2024,4,East,Furniture,Bed,46,525.22,0,24160.01
+2024,6,East,Electronics,Smartphone,36,680.47,0,24496.87
+2024,12,North,Electronics,Smart Watch,38,689.83,20,20970.71
+2024,11,North,Electronics,Laptop,13,577.03,10,6751.24
+2023,7,East,Furniture,Bookshelf,5,707.25,10,3182.6
+2023,2,East,Electronics,Tablet,9,1109.5,20,7988.43
+2023,6,North,Clothing,Jeans,3,177.27,0,531.81
+2023,2,North,Sports,Football,2,148.99,10,268.19
+2023,11,North,Food & Beverage,Coffee,45,34.92,0,1571.18
+2024,1,North,Furniture,Bookshelf,10,653.59,5,6209.11
+2024,9,North,Furniture,Chair,11,683.08,5,7138.16
+2023,10,West,Food & Beverage,Juice,18,44.61,20,642.45
+2023,12,South,Clothing,Jacket,49,212.5,0,10412.4
+2024,4,East,Clothing,T-Shirt,36,127.83,5,4371.7
+2024,6,South,Food & Beverage,Juice,25,33.35,5,792.18
+2023,11,North,Sports,Tennis Racket,37,155.62,0,5757.85
+2024,2,West,Food & Beverage,Snacks,41,29.78,0,1221.04
+2023,7,East,Food & Beverage,Snacks,26,31.93,15,705.73
+2023,1,South,Furniture,Chair,2,626.71,10,1128.08
+2024,7,West,Furniture,Chair,47,704.82,0,33126.4
+2024,2,West,Electronics,Tablet,4,963.61,5,3661.71
+2024,10,East,Food & Beverage,Juice,32,43.58,0,1394.5
+2024,1,East,Sports,Football,36,280.11,0,10083.95
+2023,9,North,Sports,Dumbbells,6,255.1,0,1530.61
+2023,9,East,Sports,Yoga Mat,44,283.7,20,9986.36
+2024,10,West,Furniture,Sofa,38,356.77,20,10845.66
+2024,9,North,Food & Beverage,Tea,13,27.36,10,320.16
+2024,12,West,Food & Beverage,Snacks,44,36.12,20,1271.57
+2024,1,North,Sports,Cricket Bat,3,156.02,0,468.07
+2024,9,South,Furniture,Table,2,742.55,10,1336.6
+2023,12,North,Electronics,Tablet,23,740.15,0,17023.35
+2023,12,North,Electronics,Headphones,2,715.97,0,1431.95
+2024,10,North,Sports,Football,43,197.73,10,7652.11
+2024,9,North,Furniture,Bed,24,522.83,10,11293.06
+2024,1,West,Clothing,T-Shirt,2,134.86,20,215.77
+2024,4,East,Clothing,Shoes,44,209.82,0,9232.26
+2024,12,East,Clothing,Jacket,8,210.84,20,1349.36
+2023,3,East,Furniture,Bookshelf,11,654.94,0,7204.39
+2024,3,South,Furniture,Table,42,650.22,10,24578.23
+2023,1,West,Electronics,Tablet,16,1080.41,5,16422.25
+2023,5,South,Food & Beverage,Water,49,30.98,0,1517.78
+2023,7,East,Sports,Yoga Mat,43,252.18,0,10843.87
+2024,10,West,Clothing,Shoes,1,120.68,0,120.68
+2023,11,East,Clothing,Jeans,8,179.25,0,1434.0
+2024,6,West,Sports,Football,6,217.89,20,1045.88
+2023,5,West,Furniture,Table,10,661.19,0,6611.94
+2023,2,West,Food & Beverage,Tea,34,24.01,0,816.19
+2023,1,East,Clothing,Jacket,3,156.58,0,469.74
+2024,9,West,Food & Beverage,Water,4,39.64,10,142.72
+2024,9,North,Sports,Football,37,179.73,20,5319.89
+2024,10,West,Furniture,Bookshelf,29,445.6,0,12922.37
+2023,10,West,Food & Beverage,Tea,32,29.2,0,934.33
+2024,3,South,Clothing,Jacket,14,194.04,0,2716.6
+2023,2,East,Sports,Tennis Racket,38,263.16,15,8499.97
+2023,6,West,Sports,Tennis Racket,44,217.42,15,8131.52
+2023,12,West,Furniture,Table,12,436.84,5,4979.99
+2023,5,West,Sports,Cricket Bat,27,163.99,5,4206.23
+2023,12,West,Electronics,Smart Watch,11,651.56,0,7167.16
+2023,7,West,Electronics,Tablet,21,778.67,20,13081.69
+2024,6,East,Sports,Dumbbells,25,220.52,10,4961.59
+2023,1,West,Electronics,Laptop,5,1118.33,10,5032.5
+2024,12,West,Electronics,Laptop,5,934.36,0,4671.78
+2023,4,East,Electronics,Tablet,5,851.17,10,3830.28
+2024,2,South,Clothing,Dress,12,140.63,0,1687.53
+2023,2,North,Electronics,Headphones,13,1174.93,20,12219.28
+2024,6,East,Food & Beverage,Coffee,41,39.32,15,1370.15
+2023,12,East,Clothing,Dress,16,159.15,0,2546.47
+2023,1,North,Sports,Dumbbells,25,170.67,5,4053.35
+2024,4,South,Furniture,Chair,19,668.74,0,12706.15
+2023,2,West,Clothing,T-Shirt,33,217.14,10,6449.2
+2023,8,West,Furniture,Sofa,34,483.62,0,16443.02
+2023,10,North,Clothing,Shoes,30,141.85,0,4255.52
+2023,12,North,Furniture,Table,49,618.94,0,30328.29
+2024,11,South,Electronics,Laptop,25,691.83,10,15566.23
+2023,7,South,Sports,Tennis Racket,1,291.25,20,233.0
+2024,10,West,Sports,Football,7,196.4,10,1237.35
+2024,1,North,Furniture,Bed,40,443.75,0,17749.92
+2024,4,South,Sports,Tennis Racket,46,183.16,10,7582.77
+2024,4,West,Food & Beverage,Juice,42,33.67,0,1414.29
+2023,11,South,Food & Beverage,Juice,49,39.88,5,1856.48
+2023,11,East,Furniture,Bookshelf,37,652.52,5,22936.22
+2024,4,North,Clothing,Dress,22,216.98,10,4296.27
+2024,8,South,Clothing,Jacket,8,210.11,10,1512.81
+2023,3,East,Clothing,Jeans,44,169.83,0,7472.35
+2024,5,North,Food & Beverage,Juice,43,44.89,10,1737.43
+2023,2,West,Sports,Yoga Mat,13,282.2,0,3668.59
+2023,5,West,Electronics,Laptop,18,593.81,10,9619.7
+2024,6,North,Electronics,Tablet,14,919.42,0,12871.89
+2023,7,South,Sports,Football,17,219.86,0,3737.58
+2023,6,North,Food & Beverage,Coffee,24,24.26,0,582.12
+2024,11,West,Sports,Football,24,178.95,15,3650.6
+2023,12,North,Electronics,Tablet,23,1132.16,5,24737.8
+2024,10,East,Clothing,Jacket,18,142.87,10,2314.44
+2023,4,East,Clothing,Shoes,36,197.74,15,6050.87
+2023,7,East,Clothing,T-Shirt,40,127.85,0,5113.83
+2024,4,North,Food & Beverage,Water,18,29.52,5,504.76
+2024,10,East,Food & Beverage,Water,20,24.82,0,496.4
+2024,2,North,Furniture,Bed,19,646.2,10,11050.09
+2023,10,North,Clothing,T-Shirt,14,115.34,5,1533.97
+2023,3,South,Furniture,Table,28,615.4,15,14646.43
+2023,6,South,Electronics,Smartphone,37,1183.85,15,37231.97
+2023,11,West,Clothing,Dress,40,212.94,20,6814.13
+2024,1,East,Clothing,T-Shirt,34,220.39,10,6744.04
+2023,12,West,Food & Beverage,Coffee,40,40.29,5,1531.12
+2024,8,South,Electronics,Tablet,5,625.6,5,2971.59
+2023,7,South,Clothing,Jeans,7,191.14,20,1070.41
+2024,7,North,Clothing,T-Shirt,24,149.61,0,3590.57
+2024,6,East,Furniture,Sofa,37,500.48,0,18517.62
+2024,4,West,Food & Beverage,Coffee,16,28.59,0,457.52
+2023,10,East,Electronics,Smart Watch,5,578.75,10,2604.38
+2023,9,South,Electronics,Smart Watch,46,843.09,10,34904.12
+2023,10,East,Electronics,Tablet,49,584.04,10,25756.27
+2024,7,North,Food & Beverage,Water,40,30.95,10,1114.07
+2023,4,North,Sports,Yoga Mat,38,271.92,5,9816.41
+2023,10,East,Sports,Tennis Racket,39,222.91,0,8693.6
+2024,9,South,Clothing,Jeans,45,142.34,0,6405.45
+2024,2,North,Electronics,Headphones,27,964.56,5,24740.92
+2023,5,West,Electronics,Headphones,23,1158.73,20,21320.72
+2023,5,North,Furniture,Chair,31,729.11,0,22602.34
+2023,9,South,Sports,Dumbbells,35,282.73,10,8905.98
+2024,7,North,Furniture,Bed,22,385.26,5,8051.87
+2024,10,East,Furniture,Chair,48,574.58,15,23442.67
+2024,11,South,Food & Beverage,Tea,29,34.99,20,811.85
+2024,4,North,Furniture,Bed,31,490.89,15,12935.01
+2024,12,South,Electronics,Laptop,25,1030.56,10,23187.62
+2024,3,South,Clothing,Dress,38,175.41,0,6665.57
+2024,9,South,Sports,Football,26,168.94,10,3953.19
